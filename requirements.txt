@@ -1,3 +1,7 @@
 Flask
 plotly
+pandas
+numpy
+scikit-learn
 gunicorn
+waitress
