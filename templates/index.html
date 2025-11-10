@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados del Modelo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1></h1>
+
+        <div class="charts">
+            <h2>Visualizaciones del Modelo</h2>
+            <img src="{{ url_for('static', filename='modelo.png') }}" alt="Valores ">
+            <img src="{{ url_for('static', filename='f1_graph.png') }}" alt="Gráfica F1 Score">
+            <img src="{{ url_for('static', filename='accuracy_graph.png') }}" alt="Gráfica Accuracy">
+        </div>
+    </div>
+</body>
+</html>

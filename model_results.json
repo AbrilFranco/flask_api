@@ -1,0 +1,62 @@
+{
+    "timestamp": "2025-11-10 01:14:10",
+    "metrics": {
+        "f1_score": 0.928133333650482,
+        "accuracy": 0.9295361220340056
+    },
+    "top_features": [
+        "Init_Win_bytes_forward",
+        "max_flowiat",
+        "flow_fin",
+        "flowPktsPerSecond",
+        "Init_Win_bytes_backward",
+        "mean_flowiat",
+        "duration",
+        "flowBytesPerSecond",
+        "fPktsPerSecond",
+        "total_fpktl"
+    ],
+    "feature_importances": {
+        "Init_Win_bytes_forward": 0.1415239585791861,
+        "max_flowiat": 0.036771745575693994,
+        "flow_fin": 0.03405200468865953,
+        "flowPktsPerSecond": 0.03317394067507067,
+        "Init_Win_bytes_backward": 0.03095777309865517,
+        "mean_flowiat": 0.029887638413943936,
+        "duration": 0.029725995460994286,
+        "flowBytesPerSecond": 0.029154432025889507,
+        "fPktsPerSecond": 0.02565267208805096,
+        "total_fpktl": 0.025262998481114546,
+        "mean_flowpktl": 0.023513337388748293,
+        "avgPacketSize": 0.023365448395151096,
+        "min_flowpktl": 0.023349223946424594,
+        "max_fpktl": 0.021380057955571425,
+        "fAvgSegmentSize": 0.021210747298784485,
+        "min_flowiat": 0.020725408495447697,
+        "mean_fpktl": 0.019732641054497655,
+        "total_fiat": 0.01936546935190663,
+        "min_fpktl": 0.017772537144011977,
+        "mean_fiat": 0.017697027629424218
+    },
+    "model_params": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 50,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+    }
+}
